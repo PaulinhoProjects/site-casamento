@@ -1,0 +1,39 @@
+{
+  "_sobre": "Dados fictícios usados no modo apresentação. Os telefones usam o padrão (11) 90000-00XX, que não pertence a ninguém.",
+  "invites": [
+    { "code": "MARINA27", "label": "Família da Mariana (teste)", "capacity": 4 },
+    { "code": "THIAGO27", "label": "Beatriz Lima (teste)", "capacity": 1 },
+    { "code": "DEMOCAMILA", "label": "Camila e André", "capacity": 2, "name": "Camila Duarte", "phone": "11900000001", "attendance": "yes",
+      "companions": [{ "name": "André Duarte", "status": "yes" }] },
+    { "code": "DEMOOLIVEI", "label": "Família Oliveira", "capacity": 5, "name": "Sandra Oliveira", "phone": "11900000002", "attendance": "yes",
+      "companions": [{ "name": "Marcos Oliveira", "status": "yes" }, { "name": "Júlia Oliveira", "status": "yes" }, { "name": "Pedro Oliveira", "status": "later" }] },
+    { "code": "DEMOLUCIA", "label": "Tia Lúcia", "capacity": 1, "name": "Lúcia Ferreira", "phone": "11900000003", "attendance": "yes" },
+    { "code": "DEMOPADRIN", "label": "Padrinhos João e Ana", "capacity": 2, "name": "João Batista", "phone": "11900000004", "attendance": "yes",
+      "companions": [{ "name": "Ana Batista", "status": "yes" }] },
+    { "code": "DEMOCOSTA", "label": "Família Costa", "capacity": 4, "name": "Ricardo Costa", "phone": "11900000005", "attendance": "no",
+      "companions": [{ "name": "Patrícia Costa", "status": "no" }] },
+    { "code": "DEMOLUCAS", "label": "Lucas Mendes", "capacity": 2, "name": "Lucas Mendes", "phone": "11900000006", "attendance": "later" },
+    { "code": "DEMOVOVO", "label": "Vovó Teresa", "capacity": 2, "name": "Teresa Souza", "phone": "11900000007", "attendance": "yes",
+      "companions": [{ "name": "Antônio Souza", "status": "yes" }] },
+    { "code": "DEMOAMIGOS", "label": "Amigos do trabalho", "capacity": 3 },
+    { "code": "DEMOFERNAN", "label": "Fernanda e Rafael", "capacity": 2, "name": "Fernanda Rocha", "phone": "11900000008", "attendance": "yes",
+      "companions": [{ "name": "Rafael Rocha", "status": "later" }] },
+    { "code": "DEMOGABRI", "label": "Gabriel Santos", "capacity": 1, "name": "Gabriel Santos", "phone": "11900000009", "attendance": "no" }
+  ],
+  "orders": [
+    { "invite": "DEMOCAMILA", "sender": "Camila Duarte", "gift": "Brinde aos noivos", "method": "pix", "note": "Que essa nova fase seja cheia de amor e parceria. Contem sempre com a gente!" },
+    { "invite": "DEMOPADRIN", "sender": "João Batista", "gift": "Passeio na lua de mel", "method": "credit_card", "note": "Para vocês voltarem com muitas histórias. Com carinho dos padrinhos." },
+    { "invite": "DEMOLUCIA", "sender": "Lúcia Ferreira", "gift": "Café da manhã na lua de mel", "method": "pix", "note": "Meus queridos, que Deus abençoe essa união. Beijos da tia." },
+    { "invite": "DEMOOLIVEI", "sender": "Sandra Oliveira", "gift": "Um cantinho na nossa casa", "method": "pix", "note": "Para a casa nova ficar do jeitinho de vocês!" },
+    { "invite": "DEMOVOVO", "sender": "Teresa Souza", "gift": "Contribuição livre", "amount": 30000, "method": "pix", "note": "Com todo o amor da vovó e do vovô." },
+    { "invite": "DEMOFERNAN", "sender": "Fernanda Rocha", "gift": "Jantar para dois", "method": "credit_card", "note": "Um brinde ao amor de vocês!" },
+    { "invite": "DEMOLUCAS", "sender": "Lucas Mendes", "gift": "Brinde aos noivos", "paid": false, "note": "" }
+  ],
+  "messages": [
+    { "invite": "DEMOCAMILA", "name": "Camila e André", "text": "Marina e Thiago, ver vocês juntos é sempre uma alegria. Que esse dia seja tão bonito quanto a história de vocês!" },
+    { "invite": "DEMOVOVO", "name": "Vovó Teresa", "text": "Meus netos queridos, rezo todos os dias pela felicidade de vocês. Estarei lá na primeira fila!" },
+    { "invite": "DEMOPADRIN", "name": "João e Ana", "text": "É uma honra sermos padrinhos de vocês. Contem com a gente para tudo, hoje e sempre." },
+    { "invite": "DEMOOLIVEI", "name": "Família Oliveira", "text": "Já estamos contando os dias! Preparem a pista de dança." },
+    { "invite": "DEMOFERNAN", "name": "Fernanda", "text": "Vocês merecem toda a felicidade do mundo. Amo vocês!" }
+  ]
+}

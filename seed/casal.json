@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "first": "Marina",
+    "second": "Thiago",
+    "date": "2027-11-20",
+    "time": "16:30",
+    "venue": "Capela do Jardim",
+    "address": "Recepção no Espaço Jardim às 18h",
+    "city": "Cidade Exemplo, MG",
+    "map": "",
+    "intro": "Queremos celebrar esse dia com vocês.",
+    "storyTitle": "Nossa história",
+    "story": "Há dias que a gente guarda pelas pessoas com quem esteve. É assim que imaginamos o nosso casamento: uma tarde para agradecer, reunir a família e os amigos e celebrar juntos o começo de uma nova etapa.",
+    "message": "Deus tem sido generoso com a gente. Queremos agradecer por esta nova etapa ao lado de quem faz parte da nossa vida. Sua presença vai deixar esse dia ainda mais especial.",
+    "accent": "#566247",
+    "cover": "capa.jpg",
+    "gallery": [
+      "galeria-1.jpg",
+      "galeria-2.jpg",
+      "galeria-3.jpg",
+      "galeria-4.jpg"
+    ],
+    "dress": "Esporte fino. Tons claros são bem-vindos!",
+    "schedule": "16:30 | Cerimônia na Capela do Jardim\n18:00 | Recepção no Espaço Jardim\n19:30 | Jantar\n21:00 | Pista de dança",
+    "tips": "Há estacionamento no local. Para quem vem de longe, o Hotel Central fica a 5 minutos e oferece desconto para os convidados.\nCrianças são muito bem-vindas!"
+  },
+  "gifts": [
+    {
+      "title": "Café da manhã na lua de mel",
+      "description": "Uma manhã sem pressa para começar a viagem.",
+      "amount": 9000,
+      "category": "Mesa e brindes",
+      "photo": "https://images.unsplash.com/photo-1721277000438-488066df7ac8?auto=format&fit=crop&w=760&q=82"
+    },
+    {
+      "title": "Brinde aos noivos",
+      "description": "Uma taça para guardar a lembrança desse dia.",
+      "amount": 12000,
+      "category": "Mesa e brindes",
+      "photo": "https://images.unsplash.com/photo-1710251750947-1f2c4431fbad?auto=format&fit=crop&w=760&q=82"
+    },
+    {
+      "title": "Jantar para dois",
+      "description": "Uma noite especial na primeira viagem como casados.",
+      "amount": 18000,
+      "category": "Mesa e brindes",
+      "photo": "https://images.unsplash.com/photo-1774509623829-881b7946b8e0?auto=format&fit=crop&w=760&q=82",
+      "quota": 3
+    },
+    {
+      "title": "Um cantinho na nossa casa",
+      "description": "Para deixar nossa casa pronta para receber os amigos.",
+      "amount": 25000,
+      "category": "Casa nova",
+      "photo": "https://images.unsplash.com/photo-1793890992602-1b16ef873a05?auto=format&fit=crop&w=760&q=82"
+    },
+    {
+      "title": "Passeio na lua de mel",
+      "description": "Para conhecer um lugar novo e voltar com boas histórias.",
+      "amount": 35000,
+      "category": "Lua de mel",
+      "photo": "galeria-2.jpg",
+      "quota": 2
+    },
+    {
+      "title": "Um fim de semana a dois",
+      "description": "Uma pausa para celebrar depois da festa.",
+      "amount": 50000,
+      "category": "Lua de mel",
+      "photo": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=760&q=82"
+    },
+    {
+      "title": "Contribuição livre",
+      "description": "Escolha o valor que desejar. Vamos usar para começar a nossa vida juntos.",
+      "amount": 10000,
+      "category": "Lua de mel",
+      "kind": "free",
+      "photo": "galeria-1.jpg"
+    }
+  ],
+  "attribution": {
+    "text": "Feito com amor para celebrar o amor.",
+    "whatsapp": "5511900000000"
+  }
+}
